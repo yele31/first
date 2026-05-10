@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>EduPrime — Courses</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body class="page">
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <a href="index.html" class="logo">Edu<span>Prime</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="courses.html">Courses</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button class="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- BANNER -->
+  <div class="page-banner">
+    <div class="banner-bg"></div>
+    <div class="banner-orb"></div>
+    <p class="breadcrumb"><a href="index.html">Home</a> / Courses</p>
+    <h1>Our <span style="color:var(--cyan)">Courses</span></h1>
+    <p>From beginner to advanced — hands-on, project-based IT courses designed to get you job-ready.</p>
+  </div>
+
+  <!-- COURSES -->
+  <div class="section">
+    <!-- Filter tabs -->
+    <div class="filter-bar">
+      <button class="ftab active" data-filter="all">All Courses</button>
+      <button class="ftab" data-filter="web">Web Dev</button>
+      <button class="ftab" data-filter="network">Networking</button>
+      <button class="ftab" data-filter="security">Security</button>
+      <button class="ftab" data-filter="programming">Programming</button>
+    </div>
+
+    <div class="courses-grid stagger">
+
+      <!-- Card 1 -->
+      <div class="ccard" data-cat="web">
+        <div class="ccard-thumb ct-1">
+          💻
+          <span class="clevel">Beginner</span>
+        </div>
+        <div class="ccard-body">
+          <h3>HTML & CSS Fundamentals</h3>
+          <p>Build your first websites from scratch. Learn semantic HTML5, modern CSS layouts, flexbox, and grid.</p>
+          <div class="ccard-meta">
+            <span>📚 24 lessons</span>
+            <span>⏱ 12 hrs</span>
+            <span>👤 340 students</span>
+          </div>
+          <div class="ccard-foot">
+            <span class="cprice free">Free</span>
+            <a href="contact.html" class="btn btn-ghost" style="padding:.45rem 1rem;font-size:.78rem">Enroll →</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="ccard" data-cat="web">
+        <div class="ccard-thumb ct-2">
+          ⚡
+          <span class="clevel inter">Intermediate</span>
+        </div>
+        <div class="ccard-body">
+          <h3>JavaScript & DOM</h3>
+          <p>Master JavaScript from variables to async/await. Build interactive pages, forms, and dynamic UIs.</p>
+          <div class="ccard-meta">
+            <span>📚 32 lessons</span>
+            <span>⏱ 18 hrs</span>
+            <span>👤 210 students</span>
+          </div>
+          <div class="ccard-foot">
+            <span class="cprice">$29</span>
+            <a href="contact.html" class="btn btn-ghost" style="padding:.45rem 1rem;font-size:.78rem">Enroll →</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="ccard" data-cat="network">
+        <div class="ccard-thumb ct-3">
+          🌐
+          <span class="clevel">Beginner</span>
+        </div>
+        <div class="ccard-body">
+          <h3>Computer Networking</h3>
+          <p>Understand TCP/IP, subnetting, routing, switching, and how the internet actually works under the hood.</p>
+          <div class="ccard-meta">
+            <span>📚 28 lessons</span>
+            <span>⏱ 14 hrs</span>
+            <span>👤 185 students</span>
+          </div>
+          <div class="ccard-foot">
+            <span class="cprice free">Free</span>
+            <a href="contact.html" class="btn btn-ghost" style="padding:.45rem 1rem;font-size:.78rem">Enroll →</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="ccard" data-cat="security">
+        <div class="ccard-thumb ct-4">
+          🔐
+          <span class="clevel inter">Intermediate</span>
+        </div>
+        <div class="ccard-body">
+          <h3>Cybersecurity Basics</h3>
+          <p>Learn threat models, encryption, firewalls, and ethical hacking fundamentals with practical labs.</p>
+          <div class="ccard-meta">
+            <span>📚 36 lessons</span>
+            <span>⏱ 20 hrs</span>
+            <span>👤 142 students</span>
+          </div>
+          <div class="ccard-foot">
+            <span class="cprice">$49</span>
+            <a href="contact.html" class="btn btn-ghost" style="padding:.45rem 1rem;font-size:.78rem">Enroll →</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="ccard" data-cat="programming">
+        <div class="ccard-thumb ct-5">
+          🐍
+          <span class="clevel">Beginner</span>
+        </div>
+        <div class="ccard-body">
+          <h3>Python Programming</h3>
+          <p>Start coding with Python — syntax, data structures, OOP, file handling, and building CLI tools.</p>
+          <div class="ccard-meta">
+            <span>📚 30 lessons</span>
+            <span>⏱ 16 hrs</span>
+            <span>👤 290 students</span>
+          </div>
+          <div class="ccard-foot">
+            <span class="cprice free">Free</span>
+            <a href="contact.html" class="btn btn-ghost" style="padding:.45rem 1rem;font-size:.78rem">Enroll →</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 6 -->
+      <div class="ccard" data-cat="security">
+        <div class="ccard-thumb ct-6">
+          🛡️
+          <span class="clevel adv">Advanced</span>
+        </div>
+        <div class="ccard-body">
+          <h3>Ethical Hacking</h3>
+          <p>Penetration testing, Kali Linux, vulnerability scanning, and responsible disclosure practices.</p>
+          <div class="ccard-meta">
+            <span>📚 44 lessons</span>
+            <span>⏱ 26 hrs</span>
+            <span>👤 98 students</span>
+          </div>
+          <div class="ccard-foot">
+            <span class="cprice">$79</span>
+            <a href="contact.html" class="btn btn-ghost" style="padding:.45rem 1rem;font-size:.78rem">Enroll →</a>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /courses-grid -->
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">Edu<span>Prime</span></a>
+        <p>Empowering the next wave of IT professionals through quality, accessible education.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Pages</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="courses.html">Courses</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Courses</h4>
+        <ul>
+          <li><a href="courses.html">Web Development</a></li>
+          <li><a href="courses.html">Networking</a></li>
+          <li><a href="courses.html">Cybersecurity</a></li>
+          <li><a href="courses.html">Programming</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 <span>EduPrime</span>. All rights reserved.</p>
+      <p>IT Group Assignment — <span>HTML · CSS · JS</span></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
